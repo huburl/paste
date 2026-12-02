@@ -277,6 +277,7 @@ pre.paste-code code { font-family: inherit; background: none; padding: 0; }
   font-size: 0.9rem; font-weight: 600; box-shadow: var(--shadow);
   transition: transform .2s ease;
 }
+
 #toast.show { transform: translate(-50%, 0); }
 #toast[data-kind=error] { background: var(--danger); color: #fff; }
 @media (prefers-reduced-motion: reduce) { #toast { transition: none; } }
